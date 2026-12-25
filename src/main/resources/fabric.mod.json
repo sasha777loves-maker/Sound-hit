@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "hitsound",
+  "version": "${version}",
+  "name": "HitSound Mod",
+  "description": "Plays a sound when hitting mobs or players.",
+  "authors": [
+    "Player"
+  ],
+  "license": "CC0-1.0",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.hitsound.HitSoundClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
