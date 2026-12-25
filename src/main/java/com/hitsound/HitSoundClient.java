@@ -23,7 +23,7 @@ public class HitSoundClient implements ClientModInitializer {
             MinecraftClient client = MinecraftClient.getInstance();
             if (client.player != null && player == client.player && !player.isSpectator()) {
                 if (entity instanceof LivingEntity living && living.isAlive() && living.hurtTime == 0) {
-                    client.getSoundManager().play(PositionedSoundInstance.master(HIT_SOUND, 1.0F, 1.0F));
+                    client.getSoundManager().play(PositionedSoundInstance.ui(HIT_SOUND, 1.0F, 1.0F));
                 }
             }
             return ActionResult.PASS;
